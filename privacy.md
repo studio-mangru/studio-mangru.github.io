@@ -8,7 +8,7 @@ permalink: /privacy/
 
 **Effective date:** 2026-04-15  
 **Controller:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
-**Contact:** mangru.studio@gmail.com
+**Contact:** studio@mangru.dev
 
 This Privacy Policy explains what information the apps published by Studio Mangru (collectively, "our Apps") collect, how it is used, and your choices. It applies to every app listed in section 1.
 
@@ -62,7 +62,7 @@ We do not share your data with advertisers, brokers, or anyone else.
 
 #### 8. Your rights
 
-You may contact **mangru.studio@gmail.com** at any time to exercise:
+You may contact **studio@mangru.dev** at any time to exercise:
 
 - **Access** — a copy of any data linked to your anonymous identifier.
 - **Deletion** — we will delete your Firebase record and any linked saves.
@@ -73,7 +73,7 @@ To help us find your record, please mention the app name, the approximate instal
 
 #### 9. Children
 
-Our apps are rated for general audiences but are not directed to children under 13. We do not knowingly collect data from children under 13. If you believe we have, contact mangru.studio@gmail.com and we will delete it.
+Our apps are rated for general audiences but are not directed to children under 13. We do not knowingly collect data from children under 13. If you believe we have, contact studio@mangru.dev and we will delete it.
 
 #### 10. Security
 
@@ -85,7 +85,7 @@ We may update this policy to reflect changes in our apps, added apps, or applica
 
 #### 12. Contact
 
-Questions, requests, or complaints: **mangru.studio@gmail.com**  
+Questions, requests, or complaints: **studio@mangru.dev**  
 Homepage: https://www.mangru.dev
 
 ---
@@ -97,7 +97,7 @@ Homepage: https://www.mangru.dev
 
 **시행일:** 2026-04-15  
 **개인정보처리자:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
-**문의:** mangru.studio@gmail.com
+**문의:** studio@mangru.dev
 
 본 방침은 Studio Mangru 가 배포하는 앱(통칭 "본 앱들")에 적용되며, 1항에 나열된 모든 앱을 대상으로 합니다.
 
@@ -143,7 +143,7 @@ Homepage: https://www.mangru.dev
 
 #### 7. 이용자 권리
 
-**mangru.studio@gmail.com** 으로 요청 시 처리합니다:
+**studio@mangru.dev** 으로 요청 시 처리합니다:
 - **열람**: 익명 식별자와 연결된 데이터 제공
 - **삭제**: Firebase 인증 레코드 및 연관 세이브 삭제
 - **크래시 수집 중단**: 해당 설치의 Crashlytics 비활성화
@@ -163,5 +163,5 @@ Homepage: https://www.mangru.dev
 
 #### 11. 개인정보 보호 책임자 및 문의
 
-책임자: Studio Mangru / 문의: mangru.studio@gmail.com  
+책임자: Studio Mangru / 문의: studio@mangru.dev  
 홈페이지: https://www.mangru.dev
