@@ -6,7 +6,7 @@ permalink: /privacy/
 
 ### Studio Mangru Privacy Policy
 
-**Effective date:** 2026-04-15  
+**Effective date:** 2026-08-25  
 **Controller:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
 **Contact:** studio@mangru.dev
 
@@ -17,10 +17,16 @@ This Privacy Policy explains what information the apps published by Studio Mangr
 This policy covers:
 
 - **Solitaire Tower** — Android (`com.mangru.solitaire`)
+- **Splat! Sticky / 찹! 찐득이** — Android (`com.mangru.chapsticky`)
 
 New apps will be listed here when published. Any app not listed above is not covered.
 
-All current apps share the same SDK stack and data practices described below. If a future app requires additional data (for example, ads or in-app purchases), we will publish an update to this policy before the new app's release.
+**Data practices differ per app:**
+
+- **Solitaire Tower** uses Firebase Authentication and Crashlytics. Sections 2 through 8 below describe it.
+- **Splat! Sticky** contains no third-party SDKs and transmits nothing. Everything it stores — scores, unlocked toys and maps, sound and language settings — stays on your device and is removed when you uninstall the app. For this app, only sections 3, 9, 11 and 12 apply; the parts of sections 2 and 4 through 8 that describe transmitted data do not.
+
+If a future app requires additional data (for example, ads or in-app purchases), we will publish an update to this policy before that app's release.
 
 #### 2. What we collect
 
@@ -95,7 +101,7 @@ Homepage: https://www.mangru.dev
 
 ### Studio Mangru 개인정보 처리방침
 
-**시행일:** 2026-04-15  
+**시행일:** 2026-08-25  
 **개인정보처리자:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
 **문의:** studio@mangru.dev
 
@@ -104,10 +110,16 @@ Homepage: https://www.mangru.dev
 #### 1. 적용 대상 앱
 
 - **솔리테어 타워** — Android (`com.mangru.solitaire`)
+- **찹! 찐득이 / Splat! Sticky** — Android (`com.mangru.chapsticky`)
 
 신규 앱 출시 시 이 목록에 추가됩니다. 목록에 없는 앱은 본 방침 적용 대상이 아닙니다.
 
-현재 본 앱들은 동일한 SDK 및 데이터 처리 방식을 공유합니다. 향후 앱이 추가 데이터(예: 광고, 인앱 결제)를 수집하게 될 경우, 해당 앱 출시 **전에** 본 방침을 갱신합니다.
+**앱마다 데이터 처리 방식이 다릅니다.**
+
+- **솔리테어 타워** 는 Firebase Authentication 및 Crashlytics 를 사용합니다. 아래 2~8항이 이에 해당합니다.
+- **찹! 찐득이** 는 제3자 SDK 를 전혀 포함하지 않으며 외부로 아무 것도 전송하지 않습니다. 저장하는 모든 정보(점수, 해금한 모형·맵, 소리·언어 설정)는 기기에만 남고 앱을 삭제하면 함께 지워집니다. 본 앱에는 3항·9항·11항·12항만 적용되며, 2항 및 4~8항 중 외부 전송을 전제로 한 내용은 적용되지 않습니다.
+
+향후 앱이 추가 데이터(예: 광고, 인앱 결제)를 수집하게 될 경우, 해당 앱 출시 **전에** 본 방침을 갱신합니다.
 
 #### 2. 수집하는 정보
 
