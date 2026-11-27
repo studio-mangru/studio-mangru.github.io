@@ -16,14 +16,14 @@ This Privacy Policy explains what information the apps published by Studio Mangr
 
 This policy covers:
 
-- **Solitaire Tower** — Android (`com.mangru.solitaire`)
+- **Mangru Solitaire** — Android (`com.mangru.solitaire`)
 - **Splat! Sticky / 찹! 찐득이** — Android (`com.mangru.chapsticky`)
 
 New apps will be listed here when published. Any app not listed above is not covered.
 
 **Data practices differ per app:**
 
-- **Solitaire Tower** uses Firebase Authentication and Crashlytics. Sections 2 through 8 below describe it.
+- **Mangru Solitaire** uses Firebase Authentication and Crashlytics. Sections 2 through 8 below describe it.
 - **Splat! Sticky** contains no third-party SDKs and transmits nothing. Everything it stores — scores, unlocked toys and maps, sound and language settings — stays on your device and is removed when you uninstall the app. For this app, only sections 3, 9, 11 and 12 apply; the parts of sections 2 and 4 through 8 that describe transmitted data do not.
 
 If a future app requires additional data (for example, ads or in-app purchases), we will publish an update to this policy before that app's release.
