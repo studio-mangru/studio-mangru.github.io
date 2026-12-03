@@ -6,7 +6,7 @@ permalink: /privacy/
 
 ### Studio Mangru Privacy Policy
 
-**Effective date:** 2026-12-01  
+**Effective date:** 2026-12-04  
 **Controller:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
 **Contact:** studio@mangru.dev
 
@@ -119,7 +119,7 @@ Homepage: https://www.mangru.dev
 
 ### Studio Mangru 개인정보 처리방침
 
-**시행일:** 2026-12-01  
+**시행일:** 2026-12-04  
 **개인정보처리자:** **Studio Mangru** ([Homepage](https://www.mangru.dev))  
 **문의:** studio@mangru.dev
 
